@@ -1,0 +1,35 @@
+서울시 자치구 7개 (강남구, 노원구, 도봉구, 서초구, 성동구, 송파구, 용산구)를 대상으로
+예산서와 환경 정책에 관련된 공공 데이터셋을 모았습니다.
+
+- 공공태양광 시설현황(2007~2025) - 개수
+    https://data.seoul.go.kr/dataList/OA-22261/F/1/datasetView.do
+    
+- 서울시 년도별 평균 대기오염도 정보(1987~2026) - 미세먼지+초미세먼지: (㎍/㎥), 기타: ppm
+    https://data.seoul.go.kr/dataList/OA-2216/S/1/datasetView.do
+    
+- 서울특별시 년도별 자치구별 가로쓰레기통 설치현황(2013~2024) - 개수
+    https://data.seoul.go.kr/dataList/OA-15068/S/1/datasetView.do
+    
+- 서울시 녹지현황 통계 (2020~2024) - 개수
+    https://data.seoul.go.kr/dataList/368/S/2/datasetView.do
+    
+- 서울시 따릉이 데이터 정보 (2023~2025) - 개수
+    https://data.seoul.go.kr/dataList/OA-13252/F/1/datasetView.do
+    
+- 서울시 쓰레기수거 현황(2020~2024) - 제외
+    https://data.seoul.go.kr/dataList/DT201004O1200082020/S/2/datasetView.do
+    
+- 서울시 자치구별 온실가스 배출량 통계(2012~2026) - (tCO₂eq)
+    https://energyinfo.seoul.go.kr/
+    
+- 서울시 자전거도로 현황(2020~2025) - 개수
+    https://data.seoul.go.kr/dataList/276/S/2/datasetView.do
+    
+- 서울시 폐기물 재활용 현황(2020~2024) - 제외
+    https://data.seoul.go.kr/dataList/DT201004O1200152020/S/2/datasetView.do
+    
+- 재정자립도(2021~2026)
+    https://data.seoul.go.kr/dataList/188/S/2/datasetView.do
+    
+- 서울시 에코마일리지 에너지사용량 통계정보(2021~2025)
+    https://data.seoul.go.kr/dataList/OA-15362/S/1/datasetView.do
